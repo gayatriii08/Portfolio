@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Primary Meta Tags -->
+  <title>Gayatri Pokharel — Cyber Security Student | Red Teaming &amp; Web Security</title>
+  <meta name="title" content="Gayatri Pokharel — Cyber Security Student | Red Teaming &amp; Web Security" />
+  <meta name="description" content="Portfolio of Gayatri Pokharel, a Cyber Security student focused on red teaming, web application security, and vulnerability research." />
+  <meta name="author" content="Gayatri Pokharel" />
+  <meta name="theme-color" content="#08090b" />
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://gayatriii08.github.io/" />
+  <meta property="og:title" content="Gayatri Pokharel — Cyber Security Student | Red Teaming" />
+  <meta property="og:description" content="Portfolio of Gayatri Pokharel, a Cyber Security student focused on red teaming, web application security, and vulnerability research." />
+  <meta property="og:image" content="assets/gayatri-portrait.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor Follower -->
+  <div id="cursor-follower" aria-hidden="true"></div>
+
+  <!-- Preloader Screen -->
+  <div id="preloader" role="alert" aria-busy="true" aria-label="Loading site content">
+    <div class="loader-content">
+      <div class="loader-status">
+        <span class="prompt">$</span> <span id="loader-text">INITIALIZING...</span>
+      </div>
+      <div class="loader-bar-bg">
+        <div class="loader-bar-fill" id="loader-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ambient Interactive Canvas Grid -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky Header Navigation -->
+  <header id="main-header">
+    <div class="nav-container">
+      <a href="#home" class="nav-brand" aria-label="Gayatri Pokharel Home">
+        <span class="brand-accent">#</span> GAYATRI.P
+      </a>
+
+      <div class="nav-status-badge">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span class="status-text">AVAILABLE FOR LEARNING &amp; COLLABORATION</span>
+      </div>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link active">HOME</a>
+        <a href="#about" class="nav-link">ABOUT</a>
+        <a href="#focus" class="nav-link">FOCUS</a>
+        <a href="#arsenal" class="nav-link">ARSENAL</a>
+        <a href="#projects" class="nav-link">PROJECTS</a>
+        <a href="#ctf" class="nav-link">CTF JOURNEY</a>
+        <a href="#terminal" class="nav-link">CONSOLE</a>
+        <a href="#contact" class="nav-link">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="section-hero">
+      <div class="hero-container">
+        <div class="hero-text-block">
+          <div class="hero-badge reveal">
+            <span class="code-tag">&lt;SECURITY_RESEARCHER&gt;</span>
+            <span class="hero-badge-text">OFFENSIVE SECURITY &amp; ETHICAL HACKING</span>
+          </div>
+
+          <h1 class="hero-name reveal">
+            GAYATRI <br />
+            <span class="text-gradient">POKHAREL</span>
+          </h1>
+
+          <h2 class="hero-role reveal">
+            Cyber Security Student <span class="role-separator">•</span> Red Teaming <span class="role-separator">•</span> Web Application Security
+          </h2>
+
+          <blockquote class="hero-tagline reveal">
+            “Breaking systems to understand how they can be secured.”
+          </blockquote>
+
+          <p class="hero-description reveal">
+            Cybersecurity student focused on offensive security, web application security, and vulnerability research. Constantly learning through CTFs, security labs, and hands-on experimentation.
+          </p>
+
+          <div class="hero-focus-tags reveal">
+            <span class="focus-pill"><span class="pill-dot"></span> RED TEAMING</span>
+            <span class="focus-pill"><span class="pill-dot"></span> WEB SECURITY</span>
+            <span class="focus-pill"><span class="pill-dot"></span> VULNERABILITY RESEARCH</span>
+          </div>
+
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-primary magnetic-btn">
+              <span>EXPLORE MY WORK</span>
+              <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+            <a href="https://github.com/gayatriii08/Coursework" target="_blank" rel="noopener noreferrer" class="btn btn-secondary magnetic-btn">
+              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              <span>GITHUB</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image-block reveal">
+          <div class="portrait-card">
+            <div class="portrait-frame">
+              <img src="assets/gayatri-portrait.jpg" alt="Editorial portrait of Gayatri Pokharel" class="portrait-img" loading="eager" />
+              <div class="portrait-overlay"></div>
+              <div class="portrait-corner top-left"></div>
+              <div class="portrait-corner top-right"></div>
+              <div class="portrait-corner bottom-left"></div>
+              <div class="portrait-corner bottom-right"></div>
+            </div>
+
+            <div class="portrait-meta-badge">
+              <div class="meta-row">
+                <span class="meta-label">FOCUS</span>
+                <span class="meta-val text-emerald">RED TEAMING</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-label">STATUS</span>
+                <span class="meta-val">STUDENT / RESEARCHER</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">// 01. BIOGRAPHY</span>
+          <h2 class="section-title">ABOUT ME</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-main-card card-glow reveal">
+            <p class="about-lead">
+              I am currently pursuing a <strong class="text-white">BSc (Hons) in Cyber Security and Ethical Hacking</strong>, driven by a deep curiosity to understand how software systems behave under adversarial conditions.
+            </p>
+            <p class="about-body">
+              My core interests lie in <span class="highlight-text">Red Teaming</span>, <span class="highlight-text">Web Application Security</span>, and <span class="highlight-text">Vulnerability Research</span>. Rather than relying solely on theoretical models, I emphasize hands-on security testing, analyzing attack vectors, and studying modern defensive mechanisms.
+            </p>
+            <p class="about-body">
+              I regularly sharpen my problem-solving skills through Capture The Flag (CTF) competitions and vulnerability labs. Over the past 6 months, I have actively participated in 10+ security challenges across leading platforms, developing practical familiarity with network enumeration, web exploits, and system privilege escalation.
+            </p>
+          </div>
+
+          <div class="about-side-grid reveal">
+            <div class="meta-widget">
+              <span class="widget-tag">PRIMARY FOCUS</span>
+              <h3 class="widget-val">OFFENSIVE SECURITY</h3>
+              <p class="widget-desc">Adversarial mindset, attack surface mapping &amp; exploit analysis.</p>
+            </div>
+
+            <div class="meta-widget">
+              <span class="widget-tag">CURRENT LEARNING</span>
+              <h3 class="widget-val text-emerald">WEB SECURITY</h3>
+              <p class="widget-desc">OWASP Top 10 vulnerabilities, business logic bugs &amp; HTTP mechanics.</p>
+            </div>
+
+            <div class="meta-widget">
+              <span class="widget-tag">METHODOLOGY</span>
+              <h3 class="widget-val">HANDS-ON LABS</h3>
+              <p class="widget-desc">Learning by breaking down vulnerabilities in isolated environments.</p>
+            </div>
+
+            <div class="meta-widget">
+              <span class="widget-tag">DEGREE PATH</span>
+              <h3 class="widget-val">BSC (HONS)</h3>
+              <p class="widget-desc">Cyber Security &amp; Ethical Hacking undergraduate studies.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECURITY FOCUS SECTION -->
+    <section id="focus" class="section-padding focus-bg">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">// 02. CORE DISCIPLINES</span>
+          <h2 class="section-title">SECURITY FOCUS</h2>
+        </div>
+
+        <div class="focus-cards-grid">
+          <div class="focus-card card-glow reveal">
+            <div class="focus-card-header">
+              <span class="focus-num">01</span>
+              <span class="focus-pill-sm">OFFENSIVE</span>
+            </div>
+            <h3 class="focus-card-title">RED TEAMING</h3>
+            <p class="focus-card-desc">
+              Focus on understanding offensive security techniques, attack surfaces, and adversarial thinking. Studying how adversaries bypass perimeter security, move laterally, and evade detection mechanisms.
+            </p>
+            <ul class="focus-list">
+              <li>Adversarial Mindset &amp; Attack Vectors</li>
+              <li>Reconnaissance &amp; Target Enumeration</li>
+              <li>Post-Exploitation Fundamentals</li>
+            </ul>
+          </div>
+
+          <div class="focus-card card-glow reveal">
+            <div class="focus-card-header">
+              <span class="focus-num">02</span>
+              <span class="focus-pill-sm">APPLICATION</span>
+            </div>
+            <h3 class="focus-card-title">WEB APPLICATION SECURITY</h3>
+            <p class="focus-card-desc">
+              Interest in identifying and understanding vulnerabilities in modern web applications. Analyzing server-side logic, API endpoints, authentication flows, and data sanitization weaknesses.
+            </p>
+            <ul class="focus-list">
+              <li>OWASP Top 10 Security Risks</li>
+              <li>SQL Injection &amp; Input Validation</li>
+              <li>Authentication &amp; Session Vulnerabilities</li>
+            </ul>
+          </div>
+
+          <div class="focus-card card-glow reveal">
+            <div class="focus-card-header">
+              <span class="focus-num">03</span>
+              <span class="focus-pill-sm">RESEARCH</span>
+            </div>
+            <h3 class="focus-card-title">VULNERABILITY RESEARCH</h3>
+            <p class="focus-card-desc">
+              Curiosity-driven exploration of security weaknesses and understanding why vulnerabilities happen. Root-cause analysis of code flaws to learn how robust patch strategies can be built.
+            </p>
+            <ul class="focus-list">
+              <li>Root-Cause Failure Analysis</li>
+              <li>Code Review &amp; Script Inspection</li>
+              <li>Laboratory Exploit Reproduction</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS / ARSENAL SECTION -->
+    <section id="arsenal" class="section-padding">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">// 03. TOOLKIT &amp; STACK</span>
+          <h2 class="section-title">TECHNICAL ARSENAL</h2>
+        </div>
+
+        <div class="arsenal-grid">
+          <!-- Programming -->
+          <div class="arsenal-card card-glow reveal">
+            <div class="arsenal-cat">
+              <svg class="cat-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              <h3 class="cat-title">PROGRAMMING</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <span class="skill-name">Python</span>
+                <span class="skill-tag">Scripting &amp; Automation</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Bash</span>
+                <span class="skill-tag">Shell Scripting</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Security Tools -->
+          <div class="arsenal-card card-glow reveal">
+            <div class="arsenal-cat">
+              <svg class="cat-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              <h3 class="cat-title">SECURITY</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <span class="skill-name">Burp Suite</span>
+                <span class="skill-tag">Web Proxy &amp; Testing</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Nmap</span>
+                <span class="skill-tag">Network Scanning</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">OWASP Top 10</span>
+                <span class="skill-tag">Web Risk Standards</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">SQL Injection</span>
+                <span class="skill-tag">Database Security</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Systems -->
+          <div class="arsenal-card card-glow reveal">
+            <div class="arsenal-cat">
+              <svg class="cat-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+              <h3 class="cat-title">SYSTEMS</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <span class="skill-name">Linux</span>
+                <span class="skill-tag">OS Administration</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Database -->
+          <div class="arsenal-card card-glow reveal">
+            <div class="arsenal-cat">
+              <svg class="cat-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+              <h3 class="cat-title">DATABASE</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <span class="skill-name">MySQL</span>
+                <span class="skill-tag">Relational Queries</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools / Workflow -->
+          <div class="arsenal-card card-glow reveal">
+            <div class="arsenal-cat">
+              <svg class="cat-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path d="M6 21V9a9 9 0 0 0 9 9"></path></svg>
+              <h3 class="cat-title">WORKFLOW</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <span class="skill-name">Git</span>
+                <span class="skill-tag">Version Control</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section-padding">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">// 04. FEATURED PROJECT</span>
+          <h2 class="section-title">SELECTED WORK</h2>
+        </div>
+
+        <div class="project-featured-container reveal">
+          <div class="project-card card-glow tilt-card">
+            <div class="project-header">
+              <div class="project-badge-group">
+                <span class="project-type-tag">CYBERSECURITY TOOL</span>
+                <span class="project-status-tag">PYTHON / NETWORKING</span>
+              </div>
+              <span class="project-repo-id">gayatriii08 / Coursework</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-info">
+                <h3 class="project-title">Port Scanner</h3>
+                <p class="project-description">
+                  A custom Python network scanning utility designed to perform multi-threaded TCP port discovery and service banner identification. Built to explore socket programming fundamentals, network protocol interaction, and network attack surface identification.
+                </p>
+
+                <div class="project-tech-stack">
+                  <span class="tech-pill">Python 3</span>
+                  <span class="tech-pill">Socket API</span>
+                  <span class="tech-pill">TCP Handshake</span>
+                  <span class="tech-pill">Multi-Threading</span>
+                  <span class="tech-pill">CLI Utility</span>
+                </div>
+
+                <div class="project-actions">
+                  <a href="https://github.com/gayatriii08/Coursework" target="_blank" rel="noopener noreferrer" class="btn btn-primary magnetic-btn">
+                    <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                    <span>VIEW ON GITHUB</span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="project-preview-code">
+                <div class="code-window">
+                  <div class="code-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="code-title">port_scanner.py</span>
+                  </div>
+                  <pre class="code-body"><code><span class="code-kw">import</span> socket
+<span class="code-kw">import</span> sys
+<span class="code-kw">from</span> datetime <span class="code-kw">import</span> datetime
+
+<span class="code-cm font-italic"># Target Host Discovery &amp; TCP Socket Connection</span>
+<span class="code-var">target</span> = <span class="code-str">"127.0.0.1"</span>
+<span class="code-fn">print</span>(<span class="code-str">f"Scanning target: {target}"</span>)
+
+<span class="code-kw">try</span>:
+    <span class="code-kw">for</span> port <span class="code-kw">in</span> <span class="code-fn">range</span>(1, 1025):
+        s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+        socket.setdefaulttimeout(0.5)
+        result = s.connect_ex((target, port))
+        <span class="code-kw">if</span> result == 0:
+            <span class="code-fn">print</span>(<span class="code-str">f"[*] Port {port}: OPEN"</span>)
+        s.close()
+<span class="code-kw">except</span> KeyboardInterrupt:
+    sys.exit()</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTF JOURNEY SECTION -->
+    <section id="ctf" class="section-padding">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">// 05. HANDS-ON PRACTICE</span>
+          <h2 class="section-title">CTF JOURNEY</h2>
+        </div>
+
+        <div class="ctf-overview-grid">
+          <div class="ctf-stat-card card-glow reveal">
+            <span class="stat-number text-emerald">06</span>
+            <span class="stat-unit">MONTHS</span>
+            <p class="stat-desc">Of consistent, hands-on cybersecurity practice &amp; lab solving.</p>
+          </div>
+
+          <div class="ctf-stat-card card-glow reveal">
+            <span class="stat-number text-gradient">10+</span>
+            <span class="stat-unit">EXPERIENCES</span>
+            <p class="stat-desc">CTF competitions, security challenges &amp; vulnerable machine labs.</p>
+          </div>
+        </div>
+
+        <div class="ctf-platforms-grid">
+          <!-- CTFtime -->
+          <div class="platform-card card-glow reveal">
+            <div class="platform-header">
+              <span class="platform-tag">COMPETITIONS</span>
+              <h3 class="platform-title">CTFtime</h3>
+            </div>
+            <p class="platform-desc">
+              Participating in global time-limited competitive CTFs to test real-time web application security and cryptography skills.
+            </p>
+          </div>
+
+          <!-- Hack The Box -->
+          <div class="platform-card card-glow reveal">
+            <div class="platform-header">
+              <span class="platform-tag text-emerald">LAB MACHINES</span>
+              <h3 class="platform-title">Hack The Box</h3>
+            </div>
+            <p class="platform-desc">
+              Enumerating and exploiting Linux and Windows target machines to build offensive security intuition and privilege escalation techniques.
+            </p>
+            <a href="https://profile.hackthebox.com/profile/019fd823-c677-7307-88a9-534e3237bdcb" target="_blank" rel="noopener noreferrer" class="platform-link">
+              VIEW HTB PROFILE &rarr;
+            </a>
+          </div>
+
+          <!-- PortSwigger -->
+          <div class="platform-card card-glow reveal">
+            <div class="platform-header">
+              <span class="platform-tag">WEB LABS</span>
+              <h3 class="platform-title">PortSwigger Academy</h3>
+            </div>
+            <p class="platform-desc">
+              Mastering web application vulnerabilities including SQL Injection, XSS, CSRF, and logic flaws in enterprise application structures.
+            </p>
+          </div>
+
+          <!-- TryHackMe -->
+          <div class="platform-card card-glow reveal">
+            <div class="platform-header">
+              <span class="platform-tag">CYBER PATHS</span>
+              <h3 class="platform-title">TryHackMe</h3>
+            </div>
+            <p class="platform-desc">
+              Completing structured offensive security rooms, web fundamentals, and network defense walkthroughs.
+            </p>
+            <a href="https://tryhackme.com/p/Angryshii" target="_blank" rel="noopener noreferrer" class="platform-link">
+              VIEW THM PROFILE &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE TERMINAL CONSOLE SECTION -->
+    <section id="terminal" class="section-padding">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">// 06. INTERACTIVE SHELL</span>
+          <h2 class="section-title">SECURITY CONSOLE</h2>
+        </div>
+
+        <div class="terminal-container card-glow reveal">
+          <div class="terminal-bar">
+            <div class="terminal-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="terminal-title">gayatri@security-lab:~ (zsh)</span>
+            <span class="terminal-badge">INTERACTIVE PORTFOLIO CLI</span>
+          </div>
+
+          <div class="terminal-window" id="terminal-window">
+            <div class="terminal-line text-muted">Type 'help' to view available commands.</div>
+            <div class="terminal-line"><span class="prompt">$</span> <span class="text-emerald">whoami</span></div>
+            <div class="terminal-output">Gayatri Pokharel — Cyber Security Student &amp; Offensive Security Researcher</div>
+            <div class="terminal-line"><span class="prompt">$</span> <span class="text-emerald">focus</span></div>
+            <div class="terminal-output">&bull; Red Teaming<br />&bull; Web Application Security<br />&bull; Vulnerability Research</div>
+          </div>
+
+          <form id="terminal-form" class="terminal-input-row" autocomplete="off">
+            <span class="prompt">$</span>
+            <input type="text" id="terminal-input" placeholder="type command (e.g. help, skills, status, clear)..." aria-label="Terminal input" />
+            <button type="submit" class="terminal-submit-btn">EXECUTE</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section-padding contact-bg">
+      <div class="container">
+        <div class="contact-card card-glow reveal">
+          <span class="section-subtitle">// 07. CONNECT &amp; COLLABORATE</span>
+          <h2 class="contact-heading">LET'S BUILD.<br /><span class="text-gradient">BREAK. LEARN.</span></h2>
+          
+          <p class="contact-subtext">
+            Interested in cybersecurity, offensive security, web application security, or security research? Connect with me through my external profiles below.
+          </p>
+
+          <div class="social-buttons-grid">
+            <a href="https://www.linkedin.com/in/gayatri-pokharel-9b8315380/" target="_blank" rel="noopener noreferrer" class="social-btn magnetic-btn">
+              <svg class="social-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.74a1.63 1.63 0 1 0 0 3.26 1.63 1.63 0 0 0 0-3.26z"/></svg>
+              <span>LINKEDIN</span>
+            </a>
+
+            <a href="https://github.com/gayatriii08/Coursework" target="_blank" rel="noopener noreferrer" class="social-btn magnetic-btn">
+              <svg class="social-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              <span>GITHUB</span>
+            </a>
+
+            <a href="https://profile.hackthebox.com/profile/019fd823-c677-7307-88a9-534e3237bdcb" target="_blank" rel="noopener noreferrer" class="social-btn magnetic-btn">
+              <svg class="social-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="4"></rect><path d="M7 10l5 3 5-3v4l-5 3-5-3z"></path></svg>
+              <span>HACK THE BOX</span>
+            </a>
+
+            <a href="https://tryhackme.com/p/Angryshii" target="_blank" rel="noopener noreferrer" class="social-btn magnetic-btn">
+              <svg class="social-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+              <span>TRYHACKME</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="main-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="footer-name">GAYATRI POKHAREL</span>
+        <span class="footer-tag">CYBER SECURITY • RED TEAMING • WEB SECURITY</span>
+      </div>
+      <div class="footer-copy">
+        &copy; 2026 Gayatri Pokharel. Static Research Portfolio.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>

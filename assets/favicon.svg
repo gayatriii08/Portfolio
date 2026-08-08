@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181c24" />
+      <stop offset="100%" stop-color="#0a0b0d" />
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#08090b"/>
+  <polygon points="32,8 54,18 54,38 32,56 10,38 10,18" fill="url(#shieldGrad)" stroke="#10b981" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M22 26 L30 32 L22 38" fill="none" stroke="url(#emeraldGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="33" y1="38" x2="42" y2="38" stroke="url(#emeraldGrad)" stroke-width="3" stroke-linecap="round"/>
+</svg>
